@@ -1,0 +1,2 @@
+# gestionale2f2000
+GESTIONALE AZIENDALE 
